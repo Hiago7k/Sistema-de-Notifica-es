@@ -19,6 +19,6 @@ public class Comunicacao {
 
     @Override
     public String toString() {
-        return String.format("Meio %s | Mensagem %s", this.getNome(), this.getMensagem());
+        return String.format("Meio %s | Mensagem %s%n", this.getNome(), this.getMensagem());
     }
 }
